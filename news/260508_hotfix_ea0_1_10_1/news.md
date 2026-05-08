@@ -1,0 +1,14 @@
+- fixed start run button incorrectly being interactable
+- fixed a multiplayer world generator desync
+- fixed fog color persisting during host migration
+- fixed hard mode modifiers persisting between runs
+- fixed some quests not correctly unlocking for players with older save files
+- fixed a potential issue where the stat screen can't be closed again after it has been opened
+- fixed smorgasbord spawning free food
+- fixed slot machines breaking after a while when players have high damage stats
+- fixed some cosmetic combination issues
+- fixed swinging axes taking too long to register a hit
+- fixed -nonvrmode launch option having a broken pointer
+- fixed getting negative coins or keys on host migration
+- fixed glittering orb breaking ghost fights
+- added some small hover infos into the multiplayer room  creation screen

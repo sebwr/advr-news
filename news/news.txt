@@ -1,3 +1,7 @@
+TITLE: Hotfix ea0.1.10.1
+DATE: 2026-05-08
+PATH: https://raw.githubusercontent.com/erthu-games/advr-news/refs/heads/master/news/260508_hotfix_ea0_1_10_1/news.md
+---
 TITLE: The Stay Together Update
 DATE: 2026-04-30
 THUMBNAIL: https://raw.githubusercontent.com/erthu-games/advr-news/refs/heads/master/news/260430_the_stay_together_update/stay_together_update_1440p_thumb.jpg
