@@ -1,0 +1,1 @@
+- fixed steam frame activatable relics button sometimes not working

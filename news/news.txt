@@ -1,3 +1,11 @@
+TITLE: Hotfix ea0.1.10.2.1
+DATE: 2026-09-26
+PATH: https://raw.githubusercontent.com/erthu-games/advr-news/refs/heads/master/news/260926_hotfix_ea0_1_10_2_1/news.md
+---
+TITLE: Hotfix ea0.1.10.2
+DATE: 2026-08-21
+PATH: https://raw.githubusercontent.com/erthu-games/advr-news/refs/heads/master/news/260821_hotfix_ea0_1_10_2/news.md
+---
 TITLE: Hotfix ea0.1.10.1
 DATE: 2026-05-08
 PATH: https://raw.githubusercontent.com/erthu-games/advr-news/refs/heads/master/news/260508_hotfix_ea0_1_10_1/news.md
